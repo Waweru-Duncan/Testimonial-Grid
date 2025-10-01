@@ -1,0 +1,82 @@
+body{
+    background-color: white;
+}
+.container{
+    display:grid;
+    grid-template-columns: repeat(2 1fr);
+    gap: 20px;
+    background-color: white;
+}
+/*Mobile*/
+@media screen and (max-width:400px){
+     .container{
+        width:100%;
+        background-color:chocolate;
+        display: flex;
+        flex-direction: column;
+        }
+    body{
+        background-color: black;
+    }
+    }
+/*Tablet*/
+@media screen and (min-width:401px) and (max-width:768px){
+    .container{
+        background-color:bisque;
+        display: flex;
+        flex-direction: column;
+
+    }
+}
+
+.item1{
+    background-color: hsl(263, 55%, 52%);
+    grid-column: 1 /span 2;
+    grid-row: 1 /span 1;
+    border-radius: 20px;
+    padding: 20px;
+    color: white;
+    box-shadow: 5px 5px 10px black;
+}
+.image img{
+    border-radius: 50%;
+
+}
+.item2{
+    background-color: hsl(217, 19%, 35%);
+    color: white;
+    grid-column: 3 /span 1;
+    grid-row: 1 /span 1;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px black;
+}
+.item3{
+    background-color: white;
+    color: hsl(224, 10%, 45%);
+    grid-column:1 /span 1;
+    grid-row: 2 /span 1;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 5px 5px 10px black;
+
+}
+.item4{
+    background-color: hsl(219, 29%, 14%);
+    color: white;
+    grid-column: 2 /span 2;
+    grid-row: 2 /span 1;
+    border-radius: 20px;
+    padding:20px;
+    box-shadow: 5px 5px 10px black;
+}
+.item5{
+    background-color: white;
+    color: hsl(224, 10%, 45%);
+    border-radius: 20px;
+    grid-row: 1 /span 2;
+    grid-column: 4 /span 1;
+    padding: 20px;
+    box-shadow: 5px 5px 10px black;
+
+}
